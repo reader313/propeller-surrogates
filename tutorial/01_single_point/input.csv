@@ -1,0 +1,2 @@
+case,family,chord_ratio_r030,chord_ratio_r050,chord_ratio_r090,chord_ratio_r095,beta_offset_r030_deg,beta_offset_r045_deg,beta_offset_r065_deg,beta_offset_r095_deg,tc_ratio_r030,tc_ratio_r060,tc_ratio_r090,D_in,J,n_rpm,ct_bem,cp_bem
+example_1,apc_type,0.9439,0.7422,0.8799,0.8961,10.9445,10.9363,9.0795,6.6561,0.958,1.0172,0.9238,9.1979,0.6,5000,0.04216824688550652,0.034759728810091095

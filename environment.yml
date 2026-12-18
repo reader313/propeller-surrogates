@@ -1,0 +1,10 @@
+name: propsurr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.2.5
+  - scipy=1.15.2
+  - pytest
+  - matplotlib
+  - pip
