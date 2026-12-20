@@ -1,7 +1,8 @@
 # propeller-surrogates
 
 Trained surrogate models that predict the thrust and power coefficients of small two-bladed UAV propellers, with the
-code to run them. They accompany the paper *[title, authors and journal to be added on publication]*.
+code to run them. They were developed in a study of the author on surrogate-based propeller optimization; the related
+publication will be linked here when it is available.
 
 ## Contents
 
@@ -112,7 +113,12 @@ the prediction is an extrapolation and should be treated with care.
 
 ## Citation
 
-Paper: *[to be added]*. Software and model files: *[Zenodo DOI to be added]*.
+The models, this code and the RANS dataset they were trained on are archived on Zenodo:
+
+> F. Baykal, *Small UAV propeller RANS dataset and surrogate models*, version 1.0.0, Zenodo, 2026.
+> https://doi.org/10.5281/zenodo.25458492
+
+The related publication will be added when it is available.
 
 ## License
 
